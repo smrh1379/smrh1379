@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 310" width="1080" height="310" role="img" aria-labelledby="title desc">
+ <title id="title">Hooshafarin Platform</title>
+ <desc id="desc">Client to AI gateway to Wallet. Stream tokens. Settle usage.</desc>
+ <defs>
+  <linearGradient id="lit" x2=".3" y2="1"><stop stop-color="#ffe0a5"/><stop offset="1" stop-color="#daa05a"/></linearGradient>
+  <linearGradient id="dark" x2=".62" y2="1"><stop stop-color="#4b535d"/><stop offset="1" stop-color="#191e25"/></linearGradient>
+  <radialGradient id="halo"><stop stop-color="#daa05a" stop-opacity=".34"/><stop offset="1" stop-color="#daa05a" stop-opacity="0"/></radialGradient>
+  <pattern id="mesh" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#929bad" opacity=".22"/></pattern>
+  <style>
+    text {font-family:'Segoe UI',Arial,sans-serif;font-weight:600;fill:#edf2f6}
+    .mono {font-family:'Courier New',monospace;font-size:19px;letter-spacing:1px;fill:#ffe0a5}
+    .dash {stroke:#ffe0a5;stroke-dasharray:3 14;stroke-linecap:round;stroke-width:3}
+    .pulse {stroke:#ffe0a5;stroke-dasharray:18 270;stroke-width:4;stroke-linecap:round}
+    @media (prefers-reduced-motion: no-preference) {
+      .dash {animation: flow 1.8s linear infinite}
+      .pulse {animation: trail 3.6s linear infinite}
+      .alive {animation: breathe 2.4s ease-in-out infinite alternate}
+    }
+    @keyframes flow {to{stroke-dashoffset:-34}}
+    @keyframes trail {to{stroke-dashoffset:-288}}
+    @keyframes breathe {to{opacity:.38}}
+  </style>
+ </defs>
+ <rect width="1080" height="310" rx="18" fill="#0c1016"/>
+ <rect y="75" width="1080" height="235" rx="18" fill="url(#mesh)"/>
+ <path d="M0 74h1080" stroke="#30343c"/>
+ <text x="34" y="47" class="mono">01 /</text>
+ <text x="118" y="49" font-size="32">Hooshafarin Platform</text>
+ <path d="M880 20h164v36H880z" fill="#daa05a" opacity=".10"/>
+ <text x="897" y="45" class="mono">RUN LAB</text>
+ <path d="M1007 45l13 -13m-13 0h13v13" stroke="#ffe0a5" stroke-width="2.5" fill="none"/>
+<g transform="translate(201,177)">
+   <g transform="translate(269 0) scale(-1 1)">
+   <path d="M0 0H267" stroke="#47505b" stroke-width="1.5"/>
+   <path d="M0 0H267" class="dash" opacity=".55"/>
+   <path d="M0 0H267" class="pulse" style="animation-delay:-1.8s"/>
+   <path d="M256 -7L269 0 256 7" stroke="#ffe0a5" stroke-width="3" fill="none"/></g>
+   <text x="134" y="-23" text-anchor="middle" class="mono" style="font-size:18px;letter-spacing:0">Stream tokens</text>
+  </g>
+<g transform="translate(611,177)">
+   <g transform="translate(0)">
+   <path d="M0 0H267" stroke="#47505b" stroke-width="1.5"/>
+   <path d="M0 0H267" class="dash" opacity=".55"/>
+   <path d="M0 0H267" class="pulse" style="animation-delay:-0.0s"/>
+   <path d="M256 -7L269 0 256 7" stroke="#ffe0a5" stroke-width="3" fill="none"/></g>
+   <text x="134" y="-23" text-anchor="middle" class="mono" style="font-size:18px;letter-spacing:0">Settle usage</text>
+  </g>
+<g transform="translate(130 176)"><ellipse class="alive" rx="106" ry="90" fill="url(#halo)"/>
+<rect x="-51" y="-36" width="102" height="66" rx="7" fill="url(#dark)" stroke="#daa05a" stroke-width="2.5"/><path d="M-21 43h42M0 30v13" stroke="#ffe0a5" stroke-width="4"/>
+<path d="M-29 -15l15 12-15 12M-7 10H21" fill="none" stroke="#ffe0a5" stroke-width="5"/>
+<text y="99" text-anchor="middle" font-size="25">Client</text></g>
+<g transform="translate(540 176)"><ellipse class="alive" rx="106" ry="90" fill="url(#halo)"/>
+<g transform="translate(0,16)"><path fill="#0b0f15" stroke="#daa05a" stroke-width="1.5" d="M-56 0v12L0 34.959999999999994 56 12V0Z"/><path d="M0 22.959999999999997v12" stroke="#daa05a"/><path d="M-56 0L0 -22.959999999999997 56 0 0 22.959999999999997Z" stroke="#ffe0a5" stroke-width="1.5" fill="url(#dark)"/></g>
+<g transform="translate(0,-5)"><path fill="#0b0f15" stroke="#daa05a" stroke-width="1.5" d="M-56 0v12L0 34.959999999999994 56 12V0Z"/><path d="M0 22.959999999999997v12" stroke="#daa05a"/><path d="M-56 0L0 -22.959999999999997 56 0 0 22.959999999999997Z" stroke="#ffe0a5" stroke-width="1.5" fill="url(#lit)"/></g>
+<g transform="translate(0,-26)"><path fill="#0b0f15" stroke="#daa05a" stroke-width="1.5" d="M-56 0v12L0 34.959999999999994 56 12V0Z"/><path d="M0 22.959999999999997v12" stroke="#daa05a"/><path d="M-56 0L0 -22.959999999999997 56 0 0 22.959999999999997Z" stroke="#ffe0a5" stroke-width="1.5" fill="url(#dark)"/></g>
+<path d="M-19 -26l19 -8 19 8-19 8Z" fill="#ffe0a5"/>
+<text y="99" text-anchor="middle" font-size="25">AI gateway</text></g>
+<g transform="translate(950 176)"><ellipse class="alive" rx="106" ry="90" fill="url(#halo)"/>
+<g transform="translate(0 14)"><path d="M-43 0v21a43 14 0 0 0 86 0V0" stroke="#daa05a" stroke-width="2" fill="#14191f"/><ellipse rx="43" ry="14" stroke="#ffe0a5" stroke-width="1.5" fill="url(#dark)"/><circle cx="25" cy="22" r="2.5" fill="#ffe0a5"/></g>
+<g transform="translate(0 -11)"><path d="M-43 0v21a43 14 0 0 0 86 0V0" stroke="#daa05a" stroke-width="2" fill="#14191f"/><ellipse rx="43" ry="14" stroke="#ffe0a5" stroke-width="1.5" fill="url(#dark)"/><circle cx="25" cy="22" r="2.5" fill="#ffe0a5"/></g>
+<g transform="translate(0 -36)"><path d="M-43 0v21a43 14 0 0 0 86 0V0" stroke="#daa05a" stroke-width="2" fill="#14191f"/><ellipse rx="43" ry="14" stroke="#ffe0a5" stroke-width="1.5" fill="url(#lit)"/><circle cx="25" cy="22" r="2.5" fill="#ffe0a5"/></g>
+<text y="99" text-anchor="middle" font-size="25">Wallet</text></g>
+</svg>

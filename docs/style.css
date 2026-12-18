@@ -1,0 +1,48 @@
+:root{color-scheme:dark;--accent:#f2c888;--border:#293039;--base:#0c1016;--mono:'SFMono-Regular',Consolas,'Liberation Mono',monospace}
+*{box-sizing:border-box}
+body{max-width:1200px;margin:auto;background:#080b10;color:#f4f4ef;padding:0 4%;font:16px/1.55 system-ui,sans-serif}
+header,footer,nav,.buttons{display:flex;align-items:center;gap:12px}
+header,footer{justify-content:space-between;padding:24px 0;font:15px var(--mono)}
+header{border-bottom:1px solid var(--border)}
+header span,footer{color:#969faa}
+a{color:inherit;text-decoration:none}
+a:hover,header b,header a:last-child,footer a{color:var(--accent)}
+nav{margin:25px 0 40px;gap:28px}
+nav a{color:#979fac;font:14px var(--mono);padding:10px 0;border-bottom:2px solid transparent}
+nav span{font:600 16px system-ui}
+nav a[aria-current]{color:var(--accent);border-color:var(--accent)}
+.eyebrow{text-transform:uppercase;letter-spacing:.12em;color:var(--accent);font:600 12px/1.4 var(--mono)}
+h1{font-size:clamp(31px,4vw,55px);line-height:1.08;letter-spacing:-.046em;max-width:26ch;text-wrap:balance;margin:12px 0 36px}
+.bench{display:grid;grid-template-columns:minmax(0,1.85fr) minmax(285px,1fr);gap:20px}
+.experiment,aside{background:var(--base);border:1px solid var(--border);border-radius:16px;overflow:hidden}
+.graphic{width:100%;overflow:hidden;aspect-ratio:1080/234}
+img{width:100%;height:auto;display:block;transform:translateY(-24.5%)}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);text-align:center;background:#111720}
+.metrics div{padding:16px 3px;border-top:2px solid transparent;border-bottom:1px solid var(--border);display:grid;grid-template-rows:1fr auto;align-items:center}
+.metrics div+div{border-left:1px solid var(--border)}
+.metrics .active{border-top-color:var(--accent);background:color-mix(in srgb,var(--accent) 6%,transparent)}
+.metrics span{font:13px var(--mono);color:#b9bfca}
+.metrics strong{color:var(--accent);font-size:clamp(15px,2vw,22px);font-weight:550}
+.controls,aside{padding:24px}
+button,select{cursor:pointer;font:600 15px system-ui;background:#171c24;border:1px solid #363e49;border-radius:8px;padding:12px 18px;color:inherit}
+button:disabled{opacity:.42;cursor:default}
+button:enabled:hover,select:hover{border-color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+select{display:block;width:100%;font-weight:400;margin:6px 0 20px}
+.buttons{flex-wrap:wrap;gap:10px}
+#play{background:var(--accent);color:#101113;border-color:var(--accent);flex:1}
+input{width:100%;accent-color:var(--accent);cursor:pointer;margin:22px 0 0}
+aside{display:grid;grid-template-rows:auto 1fr auto;gap:15px}
+#count{float:right}
+ol{list-style:decimal-leading-zero;padding:0 3px 0 34px;color:#aeb6c2;overflow:auto;height:265px;font-size:14px;margin:0;scrollbar-width:thin}
+ol:empty{padding:0}
+ol:empty::before{content:'Choose a scenario and press Run simulation, or step through one event at a time.';display:block;max-width:28ch}
+li{margin-bottom:12px;padding-left:5px}
+li::marker{color:var(--accent);font:13px var(--mono)}
+li:last-child{color:#fff}
+.note{border-top:1px solid var(--border);padding-top:16px}
+p{margin:7px 0 0;color:#c9ced6;font-size:15px}
+footer{font:14px/1.6 system-ui;flex-wrap:wrap}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(max-width:850px){.bench{grid-template-columns:1fr}ol{height:170px}nav{margin:14px 0 28px}h1{margin-bottom:24px}body{max-width:670px}aside{gap:12px}}
+@media(max-width:500px){header{font-size:13px}nav{gap:17px}nav a{font-size:11px}nav span{font-size:14px}button,select{font-size:13px;padding:12px 10px}.metrics span{font-size:11px}.controls,aside{padding:16px}.buttons{gap:6px}.bench{gap:13px}.metrics div{padding:11px 2px}input{margin-top:16px}}

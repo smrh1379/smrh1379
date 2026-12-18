@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Systems Lab · Mohammadreza Hosseini</title>
+  <meta name="description" content="Interactive models of AI inference billing, reliable cloud provisioning and live video backpressure by Mohammadreza Hosseini.">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="lab.mjs"></script>
+</head>
+<body>
+<header>
+  <a href="https://github.com/smrh1379"><b>&gt;_</b> smrh1379 <span>/ Systems Lab</span></a>
+  <a href="https://github.com/smrh1379/smrh1379/blob/main/docs/models.mjs">Source ↗</a>
+</header>
+<main>
+  <nav aria-label="Experiments">
+    <a href="#stream">01 <span>Inference</span></a>
+    <a href="#cloud">02 <span>Cloud</span></a>
+    <a href="#vision">03 <span>Video</span></a>
+  </nav>
+  <noscript>These simulations require JavaScript. The diagrams and walkthroughs are also available on <a href="https://github.com/smrh1379">my profile</a>.</noscript>
+  <div class="eyebrow" id="project"></div>
+  <h1></h1>
+  <div class="bench">
+    <div class="experiment">
+      <div class="graphic"><img alt="" width="1080" height="310"></div>
+      <div class="metrics"></div>
+      <div class="controls">
+        <label for="scenario">Scenario</label>
+        <select id="scenario"></select>
+        <div class="buttons">
+          <button id="play">Run simulation</button>
+          <button id="step">Step →</button>
+          <button id="reset">Reset</button>
+        </div>
+        <label class="sr" for="seek">Inspect a step</label>
+        <input type="range" id="seek" value="0" min="0" max="1">
+      </div>
+    </div>
+    <aside>
+      <div class="eyebrow">Event trace <span id="count"></span></div>
+      <ol aria-label="Execution steps" tabindex="0"></ol>
+      <div class="sr" role="status" id="status"></div>
+      <div class="note"><div class="eyebrow" id="caption"></div><p id="result"></p></div>
+    </aside>
+  </div>
+  <footer>
+    <span>Illustrative models with synthetic events. Everything runs in this browser.</span>
+    <a href="https://github.com/smrh1379/smrh1379/tree/main/tests">Read the tests ↗</a>
+  </footer>
+</main>
+</body>
+</html>
