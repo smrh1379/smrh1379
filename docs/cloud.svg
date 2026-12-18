@@ -52,9 +52,9 @@
 <path d="M-19 -26l19 -8 19 8-19 8Z" fill="#95efda"/>
 <text y="99" text-anchor="middle" font-size="25">Provisioner</text></g>
 <g transform="translate(540 176)"><ellipse class="alive" rx="106" ry="90" fill="url(#halo)"/>
-<g transform="translate(0 14)"><path d="M-43 0v21a43 14 0 0 0 86 0V0" stroke="#4fac9d" stroke-width="2" fill="#14191f"/><ellipse rx="43" ry="14" stroke="#95efda" stroke-width="1.5" fill="url(#dark)"/><circle cx="25" cy="22" r="2.5" fill="#95efda"/></g>
-<g transform="translate(0 -11)"><path d="M-43 0v21a43 14 0 0 0 86 0V0" stroke="#4fac9d" stroke-width="2" fill="#14191f"/><ellipse rx="43" ry="14" stroke="#95efda" stroke-width="1.5" fill="url(#dark)"/><circle cx="25" cy="22" r="2.5" fill="#95efda"/></g>
-<g transform="translate(0 -36)"><path d="M-43 0v21a43 14 0 0 0 86 0V0" stroke="#4fac9d" stroke-width="2" fill="#14191f"/><ellipse rx="43" ry="14" stroke="#95efda" stroke-width="1.5" fill="url(#lit)"/><circle cx="25" cy="22" r="2.5" fill="#95efda"/></g>
+<g transform="translate(0 -33)"><rect x="-48" y="-11" width="96" height="22" rx="4" fill="url(#dark)" stroke="#95efda" stroke-width="1.6"/><path d="M-36 -4v8m7 -8v8m7 -8v8m7 -8v8m7 -8v8" stroke="#4fac9d" stroke-width="3"/><circle cx="35" cy="0" r="3" fill="#95efda"/><circle cx="23" cy="0" r="3" fill="#4fac9d"/></g>
+<g transform="translate(0 -6)"><rect x="-48" y="-11" width="96" height="22" rx="4" fill="url(#dark)" stroke="#95efda" stroke-width="1.6"/><path d="M-36 -4v8m7 -8v8m7 -8v8m7 -8v8m7 -8v8" stroke="#4fac9d" stroke-width="3"/><circle cx="35" cy="0" r="3" fill="#95efda"/><circle cx="23" cy="0" r="3" fill="#4fac9d"/></g>
+<g transform="translate(0 21)"><rect x="-48" y="-11" width="96" height="22" rx="4" fill="url(#dark)" stroke="#95efda" stroke-width="1.6"/><path d="M-36 -4v8m7 -8v8m7 -8v8m7 -8v8m7 -8v8" stroke="#4fac9d" stroke-width="3"/><circle cx="35" cy="0" r="3" fill="#95efda"/><circle cx="23" cy="0" r="3" fill="#4fac9d"/></g>
 <text y="99" text-anchor="middle" font-size="25">Compute</text></g>
 <g transform="translate(950 176)"><ellipse class="alive" rx="106" ry="90" fill="url(#halo)"/>
 <path d="M0 -49L42 -32V-4Q42 29 0 50Q-42 29 -42 -4V-32Z" fill="url(#dark)" stroke="#95efda" stroke-width="2"/><path d="M-21 -2L-5 15 24-17" stroke="#95efda" stroke-width="6" fill="none"/>

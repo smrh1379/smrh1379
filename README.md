@@ -1,12 +1,12 @@
-<a href="https://smrh1379.github.io/smrh1379/"><img src="./header.svg" width="100%" alt="Mohammadreza Hosseini · Systems Lab · Software Architecture and Applied AI"></a>
+<a href="https://smrh1379.github.io/smrh1379/"><img src="https://raw.githubusercontent.com/smrh1379/smrh1379/08c5c52f88957279b57d924c6230e7fd2f411fbe/header.svg" width="100%" alt="Mohammadreza Hosseini · Systems Lab · Software Architecture and Applied AI"></a>
 
-**I build AI and cloud infrastructure at Hooshafarin.** My favorite problem starts with a timeout. If the work finished but the reply never arrived, what can we safely retry?
+**I build AI and cloud infrastructure at Hooshafarin.** A timeout leaves a hard question unanswered. If the work finished but the reply never arrived, what can we safely retry?
 
 [Open the lab ↗](https://smrh1379.github.io/smrh1379/)　·　[Portfolio](https://smrh1379.github.io/)　·　[LinkedIn](https://www.linkedin.com/in/seyed-mohammadreza-hosseini-8800b919a/)　·　[Email](mailto:smrh1379@gmail.com)
 
 ## Systems lab
 
-Three design decisions from my work, rebuilt as interactive models. Pick a fault, step through the trace, and check the outcome. [Source](./docs/models.mjs) · [Tests](./tests/models.test.mjs)
+Choose a failure, step through the events, and inspect the outcome. [Source](./docs/models.mjs) · [Tests](./tests/models.test.mjs)
 
 <a href="https://smrh1379.github.io/smrh1379/#stream"><img src="./docs/stream.svg" width="100%" alt="Run Hooshafarin Platform lab. The gateway streams tokens to a client and settles usage with a wallet."></a>
 
